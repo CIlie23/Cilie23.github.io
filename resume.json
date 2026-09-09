@@ -1,0 +1,207 @@
+{
+  "selectedTemplate": 1,
+  "basics": {
+    "name": "Cocîrță Ilie - Ioan",
+    "email": "cocirtailieioan@gmail.com",
+    "phone": "+40725259013",
+    "website": "https://cilie23.github.io/",
+    "location": {
+      "address": "Romania, IF"
+    }
+  },
+  "education": [
+    {
+      "startDate": "2022",
+      "endDate": "2025",
+      "institution": "Universitatea Româno - Americană din București",
+      "studyType": "Bachelor's degree",
+      "area": "Computer Science For Business Management",
+      "location": "Bd. Expoziției, Nr. 1B, Sector 1, cod 012101 București - România "
+    },
+    {
+      "institution": "Universitatea Ecologica din Bucuresti",
+      "location": "Bulevardul Doina Cornea, Nr. 1G, Sector 6, 061341, Bucuresti",
+      "studyType": "Bachelor's degree",
+      "area": "Psychology",
+      "startDate": "2022",
+      "endDate": "2025"
+    },
+    {
+      "institution": "Universitatea Româno - Americană din București",
+      "studyType": "Masters degree",
+      "startDate": "2025",
+      "endDate": "2027",
+      "area": "Computer Science For Business Management",
+      "location": "Bd. Expoziției, Nr. 1B, Sector 1, cod 012101 București - România "
+    },
+    {
+      "institution": "Universitatea din Bucuresti",
+      "location": "Șoseaua Panduri, nr. 90, Sector 5, 050663, Bucureşti.",
+      "area": "PEU",
+      "startDate": "2025",
+      "endDate": "2027",
+      "studyType": "Psychodiagnosis, Unifying Experiential Psychotherapy and personal development"
+    }
+  ],
+  "work": [
+    {
+      "website": "",
+      "startDate": "February 2024",
+      "endDate": "August 2024",
+      "highlights": [
+        "Designed and implemented responsive web interfaces with a focus on usability and performance.",
+        "Collaborated with team members to discuss project progress and resolve technical issues.",
+        "Contributed to planning and problem-solving during development meetings."
+      ],
+      "company": "RAU Center For Research In AI",
+      "position": "Frontend Web Developer (Internship)",
+      "location": "Remote"
+    }
+  ],
+  "skills": [
+    {
+      "level": "",
+      "keywords": [
+        "JavaScript/TypeScript, Tailwind, Python, C#, GDScript"
+      ],
+      "name": "Programming Languages"
+    },
+    {
+      "keywords": [
+        "Godot, Unity, Blockbench, Blender"
+      ],
+      "name": "Game Development"
+    },
+    {
+      "keywords": [
+        "Adobe Flash CS6/Adobe Animate, Krita"
+      ],
+      "name": "Drawing and Animation"
+    },
+    {
+      "keywords": [
+        "Figma, Vue.js, React"
+      ],
+      "name": "Web Design & Development"
+    },
+    {
+      "keywords": [
+        "Romanian (native), English (B2), Spanish (A1), French (A2)"
+      ],
+      "name": "Languages"
+    },
+    {
+      "keywords": [
+        "Supabase, Oracle Database/Oracle SQL Developer"
+      ],
+      "name": "Databases & Tools"
+    }
+  ],
+  "projects": [
+    {
+      "url": "https://github.com/CIlie23/TopdownSnakeGame",
+      "keywords": [
+        "Godot, Blender"
+      ],
+      "name": "Topdown Snake Game",
+      "description": "A 3D game developed in Godot for a college contest. Inspired by Vampire Survivors, the player controls a snake that defeats enemies, grows stronger, and upgrades by attaching different weapons chosen from multiple options."
+    },
+    {
+      "keywords": [
+        "Godot"
+      ],
+      "url": "https://github.com/CIlie23/ExamLearning5000",
+      "name": "Exam Learning Program",
+      "description": "A program made to help me learn for an exam. It has an AI chatbot feature that tells me why the answer I picked is wrong."
+    },
+    {
+      "keywords": [
+        "Godot, Pixelorama"
+      ],
+      "url": "https://github.com/CIlie23/GhostieWorld",
+      "name": "Ghostie World",
+      "description": "A small turn-based 3D game prototype built with the Godot engine as a quick project for a friend."
+    },
+    {
+      "keywords": [
+        "Vue.js",
+        "Typescript",
+        "Tailwind"
+      ],
+      "url": "https://github.com/CIlie23/Clinica-Speranta",
+      "name": "Psychological Counseling Platform",
+      "description": "Website which servers as my graduation project for college. It has a few features such as, client management, test sending and a psychologist - client maching system"
+    },
+    {
+      "keywords": [
+        "Unity, Blender"
+      ],
+      "url": "https://github.com/CIlie23/Kat-Klicker",
+      "name": "Kat Klicker",
+      "description": "A 3D game made in Unity where you have to click a cookie in order to earn points and buy cat figurines from an in game shop."
+    },
+    {
+      "keywords": [
+        "Python"
+      ],
+      "url": "https://github.com/CIlie23/EasySTT",
+      "name": "Romanian Speech-to-Text Python Program",
+      "description": "A program that converts spoken words into text, created to practice my Python skills."
+    },
+    {
+      "keywords": [
+        "Godot, Blender, Blockbench"
+      ],
+      "name": "Tankball Arena",
+      "description": "A 3D game made in Godot for the ScoreJam #37 game jam on itch.io. The gameplay consists of the player controlling a tank and either defending their goal or trying to score in the enemy’s goal.",
+      "url": "https://maskmajor.itch.io/tankball-arena"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Diploma",
+      "date": "11 December 2024",
+      "awarder": "3rd Place",
+      "summary": "Participated at the \"The Student Scientific Communications Session\" organized by the Romanian - American University with with the project ‘Jena Luc Morreau – A Social Experiment"
+    },
+    {
+      "title": "Diploma",
+      "date": "11 December 2024",
+      "awarder": "1st Place",
+      "summary": "Participated at the \"The Student Scientific Communications Session\" organized by the Romanian - American University with with the project ‘Godot gamedev and integration on a web platform'"
+    },
+    {
+      "title": "Diploma",
+      "date": "17 April 2024",
+      "awarder": "1st Place",
+      "summary": "Participated at the \"The Student Scientific Communications Session\" organized by the Romanian - American University with with the game 'Kobeni's Car Massacre'"
+    },
+    {
+      "summary": "Participated at the \"The Student Scientific Communications Session\" organized by the Romanian - American University with with the project 'Economia Jocului TF2'",
+      "awarder": "1st Place",
+      "date": "17 April 2024",
+      "title": "Diploma"
+    },
+    {
+      "summary": "Participated at the \"The Student Scientific Communications Session\" organized by the Romanian - American University with with the project 'Mai mult decât pasiune - Cum să creezi un joc video'",
+      "awarder": "1st Place",
+      "date": "6 December 2023",
+      "title": "Diploma"
+    },
+    {
+      "title": "Diploma",
+      "awarder": "2nd Place",
+      "date": "3 May 2023",
+      "summary": "Participated at the \"The Student Scientific Communications Session\" organized by the Romanian - American University with with the project 'Jocul Snake - reiterarea unui clasic'"
+    }
+  ],
+  "sections": [
+    "templates",
+    "profile",
+    "education",
+    "work",
+    "skills",
+    "projects",
+    "awards"
+  ]
+}
